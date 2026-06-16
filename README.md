@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I'm currently looking for work<br>👯 I'm looking to collaborate with a team<br>🌱 I'm currently learning HTML<br>💬 Ask me about my skills<br>⚡ Fun fact: I'm under 18
+🔭 I'm currently looking for work<br>👯 I'm looking to collaborate with a team<br>🌱 I'm currently learning HTML<br>💬 Ask me about my skills<br>
 
 
 ## 🌐 Socials:
