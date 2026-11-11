@@ -46,4 +46,33 @@ Estoy abierto a oportunidades como **desarrollador junior**, en remoto o en Buca
 
 <br/>
 
+<img src="assets/sec-formacion.svg" alt="Formación académica" width="100%" />
+
+### Campuslands
+
+**Enero 2026 – Presente**<br/>
+Formación intensiva en desarrollo de software: Java, Python, JavaScript, bases de datos (MySQL y PostgreSQL), automatización con n8n e inteligencia artificial.
+
+### Técnico en Sistemas · SENA
+
+Formación técnica en sistemas, base de mi trayectoria en soporte y desarrollo.
+
+### Prácticas en S.Y.C · Floridablanca, Santander
+
+**6 meses**<br/>
+Prácticas como técnico en sistemas: mantenimiento y soporte técnico.
+
+<br/>
+
+<img src="assets/sec-contacto.svg" alt="Contacto" width="100%" />
+
+**Bucaramanga, Santander, Colombia**<br/>
+**Correo:** [sebasacelas2024@gmail.com](mailto:sebasacelas2024@gmail.com)<br/>
+**LinkedIn:** [linkedin.com/in/vladimir-sebastian-acelas-rodriguez-623342427](https://www.linkedin.com/in/vladimir-sebastian-acelas-rodriguez-623342427)<br/>
+**GitHub:** [github.com/sebastianace](https://github.com/sebastianace)
+
+<a href="https://sebastianace.github.io/Portafolio-Campus/cv/Hoja-de-vida-Sebastian-Acelas.pdf"><img src="assets/btn-cv.svg" alt="Descargar hoja de vida en PDF" height="46" /></a>
+
+<br/>
+
 <img src="assets/footer.svg" alt="Construyamos algo juntos. Abierto a oportunidades como desarrollador Full Stack Junior." width="100%" />
